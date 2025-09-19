@@ -1,0 +1,438 @@
+{
+  "questions": [
+    {
+      "id": "onboarding_state_selection",
+      "text": "Which state do you live in? This helps us provide state-specific information about IEP and 504 plan requirements.",
+      "type": "singleChoice",
+      "options": [
+        "Arkansas",
+        "California",
+        "New York",
+        "Oklahoma",
+        "Texas"
+      ],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 1
+    },
+    {
+      "id": "onboarding_age_group",
+      "text": "What is your child's age group? This helps us provide age-appropriate accommodations and resources.",
+      "type": "singleChoice",
+      "options": [
+        "Preschool (3-5 years)",
+        "Elementary (6-10 years)",
+        "Middle School (11-13 years)",
+        "High School (14-18 years)",
+        "Transition Age (18-21 years)"
+      ],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 2
+    },
+    {
+      "id": "onboarding_primary_concerns",
+      "text": "What are the main areas where your child may need support? Select all that apply.",
+      "type": "multipleChoice",
+      "options": [
+        "Learning Difficulties (reading, writing, math)",
+        "Behavioral Challenges (classroom behavior, impulse control)",
+        "Attention & Focus (staying focused, completing tasks)",
+        "Communication (speech, language, expressing needs)",
+        "Physical/Medical (physical disabilities, medical conditions)",
+        "Social/Emotional (making friends, emotional regulation)",
+        "Multiple Areas (challenges in several different areas)",
+        "Not Sure Yet (still figuring out what support is needed)"
+      ],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 3
+    },
+    {
+      "id": "academic_reading_level",
+      "text": "How would you describe your child's current reading level compared to their grade level?",
+      "type": "singleChoice",
+      "options": [
+        "Well above grade level",
+        "Above grade level",
+        "At grade level",
+        "Below grade level",
+        "Well below grade level"
+      ],
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning"],
+      "isRequired": true,
+      "order": 4
+    },
+    {
+      "id": "academic_subjects_struggle",
+      "text": "Which subjects does your child struggle with most? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Reading",
+        "Writing",
+        "Math",
+        "Science",
+        "Social Studies",
+        "Foreign Language",
+        "Art/Music",
+        "Physical Education"
+      ],
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning"],
+      "isRequired": false,
+      "order": 5
+    },
+    {
+      "id": "behavioral_focus_attention",
+      "text": "Does your child have difficulty staying focused during class?",
+      "type": "yesNo",
+      "category": "behavioral",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["attention", "behavior"],
+      "isRequired": true,
+      "order": 6,
+      "skipLogic": {
+        "triggerAnswer": "No",
+        "skipToCategory": "social"
+      }
+    },
+    {
+      "id": "academic_homework_completion",
+      "text": "On a scale of 1-5, how often does your child complete homework independently?",
+      "type": "scale",
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning", "attention"],
+      "isRequired": false,
+      "order": 7
+    },
+    {
+      "id": "current_accommodations",
+      "text": "Please describe any specific accommodations your child currently receives:",
+      "type": "text",
+      "category": "current_supports",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 8
+    },
+    {
+      "id": "social_peer_interaction",
+      "text": "How well does your child interact with peers during group activities?",
+      "type": "singleChoice",
+      "options": [
+        "Very well",
+        "Well",
+        "Sometimes struggles",
+        "Often struggles",
+        "Rarely participates"
+      ],
+      "category": "social",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["social", "communication", "behavior"],
+      "isRequired": true,
+      "order": 9
+    },
+    {
+      "id": "physical_medical_conditions",
+      "text": "Does your child have any diagnosed medical conditions that affect their learning?",
+      "type": "yesNo",
+      "category": "physical",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["physical", "learning"],
+      "isRequired": true,
+      "order": 7
+    },
+    {
+      "id": "goals_educational_support",
+      "text": "What are your main goals for your child's educational support? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Improve academic performance",
+        "Better classroom behavior",
+        "Increased independence",
+        "Better social skills",
+        "Preparation for transitions",
+        "Access to general education curriculum",
+        "Development of life skills",
+        "Career preparation"
+      ],
+      "category": "goals",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 8
+    },
+    {
+      "id": "communication_speech_language",
+      "text": "Does your child receive speech-language therapy services?",
+      "type": "yesNo",
+      "category": "communication",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["communication"],
+      "isRequired": false,
+      "order": 9
+    },
+    {
+      "id": "behavioral_classroom_management",
+      "text": "Which behavioral strategies work best for your child? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Visual schedules",
+        "Frequent breaks",
+        "Clear expectations",
+        "Positive reinforcement",
+        "Quiet workspace",
+        "Movement opportunities",
+        "Sensory tools",
+        "Check-ins with teacher"
+      ],
+      "category": "behavioral",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["behavior", "attention"],
+      "isRequired": false,
+      "order": 10
+    },
+    {
+      "id": "academic_testing_accommodations",
+      "text": "Has your child used any testing accommodations in the past?",
+      "type": "yesNo",
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning", "attention"],
+      "isRequired": false,
+      "order": 11
+    },
+    {
+      "id": "family_primary_language",
+      "text": "What is the primary language spoken at home?",
+      "type": "singleChoice",
+      "options": [
+        "English",
+        "Spanish",
+        "French",
+        "Mandarin",
+        "Other"
+      ],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["communication", "learning"],
+      "isRequired": false,
+      "order": 12
+    },
+    {
+      "id": "transition_post_secondary_goals",
+      "text": "What are your child's post-secondary goals? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Four-year college",
+        "Community college",
+        "Trade/vocational school",
+        "Employment",
+        "Independent living",
+        "Continuing education",
+        "Military service"
+      ],
+      "category": "goals",
+      "ageGroups": ["high", "transition"],
+      "concerns": ["learning", "social", "physical"],
+      "isRequired": false,
+      "order": 13
+    },
+    {
+      "id": "social_emotional_regulation",
+      "text": "How does your child typically handle frustration or disappointment?",
+      "type": "singleChoice",
+      "options": [
+        "Manages emotions independently",
+        "Needs some support to cope",
+        "Requires significant support",
+        "Often has emotional outbursts",
+        "Shuts down or withdraws"
+      ],
+      "category": "social",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["social", "behavior"],
+      "isRequired": true,
+      "order": 14
+    },
+    {
+      "id": "physical_motor_skills",
+      "text": "Does your child need support with fine or gross motor skills?",
+      "type": "multipleChoice",
+      "options": [
+        "Writing/handwriting",
+        "Using scissors or tools",
+        "Physical coordination",
+        "Balance and movement",
+        "Self-care tasks",
+        "No motor skill concerns"
+      ],
+      "category": "physical",
+      "ageGroups": ["preschool", "elementary", "middle"],
+      "concerns": ["physical"],
+      "isRequired": false,
+      "order": 15
+    },
+    {
+      "id": "attention_executive_function",
+      "text": "Which executive functioning skills are most challenging for your child? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Organization",
+        "Time management",
+        "Following multi-step directions",
+        "Starting tasks",
+        "Staying on task",
+        "Switching between activities",
+        "Working memory",
+        "Planning ahead"
+      ],
+      "category": "behavioral",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["attention", "learning"],
+      "isRequired": false,
+      "order": 16
+    },
+    {
+      "id": "preschool_play_skills",
+      "text": "How does your child engage in play with others?",
+      "type": "singleChoice",
+      "options": [
+        "Easily joins group play",
+        "Plays well with one friend",
+        "Prefers parallel play",
+        "Struggles with sharing",
+        "Prefers solitary play"
+      ],
+      "category": "social",
+      "ageGroups": ["preschool"],
+      "concerns": ["social", "communication"],
+      "isRequired": false,
+      "order": 17
+    },
+    {
+      "id": "high_school_career_interest",
+      "text": "What career areas interest your child? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Healthcare",
+        "Technology",
+        "Education",
+        "Arts and entertainment",
+        "Business",
+        "Skilled trades",
+        "Service industry",
+        "Public safety",
+        "Not sure yet"
+      ],
+      "category": "goals",
+      "ageGroups": ["high", "transition"],
+      "concerns": ["learning"],
+      "isRequired": false,
+      "order": 18
+    },
+    {
+      "id": "teacher_feedback_themes",
+      "text": "What themes do you notice in teacher feedback about your child?",
+      "type": "text",
+      "category": "current_supports",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning", "behavior", "social"],
+      "isRequired": false,
+      "order": 19
+    },
+    {
+      "id": "support_team_members",
+      "text": "Which professionals currently work with your child? (Select all that apply)",
+      "type": "multipleChoice",
+      "options": [
+        "Special education teacher",
+        "Speech-language pathologist",
+        "Occupational therapist",
+        "Physical therapist",
+        "School psychologist",
+        "Social worker",
+        "Behavior specialist",
+        "Reading specialist",
+        "None currently"
+      ],
+      "category": "current_supports",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 20
+    }
+  ],
+  "stateSpecificQuestions": {
+    "california": [
+      {
+        "id": "ca_specific_timeline",
+        "text": "Are you aware that California requires IEP meetings to be held at least annually, with evaluations every 3 years?",
+        "type": "yesNo",
+        "category": "current_supports",
+        "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+        "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+        "isRequired": false,
+        "order": 21
+      }
+    ],
+    "texas": [
+      {
+        "id": "tx_specific_ardc",
+        "text": "In Texas, the IEP team is called the ARD (Admission, Review, and Dismissal) Committee. Have you participated in an ARD meeting before?",
+        "type": "yesNo",
+        "category": "current_supports",
+        "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+        "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+        "isRequired": false,
+        "order": 21
+      }
+    ],
+    "newYork": [
+      {
+        "id": "ny_specific_cse",
+        "text": "Are you familiar with New York's Committee on Special Education (CSE) process?",
+        "type": "yesNo",
+        "category": "current_supports",
+        "ageGroups": ["elementary", "middle", "high", "transition"],
+        "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+        "isRequired": false,
+        "order": 21
+      }
+    ],
+    "arkansas": [
+      {
+        "id": "ar_specific_resources",
+        "text": "Would you like information about Arkansas's Parent Information and Training Center?",
+        "type": "yesNo",
+        "category": "current_supports",
+        "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+        "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+        "isRequired": false,
+        "order": 21
+      }
+    ],
+    "oklahoma": [
+      {
+        "id": "ok_specific_advocacy",
+        "text": "Are you aware of Oklahoma's special education advocacy resources and parent rights?",
+        "type": "yesNo",
+        "category": "current_supports",
+        "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+        "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+        "isRequired": false,
+        "order": 21
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+graph TB
+    subgraph "iOS Application"
+        UI[SwiftUI Views]
+        NC[Navigation Controller]
+        QE[Question Engine]
+        VAL[Validation Layer]
+    end
+
+    subgraph "Business Logic"
+        AI[AI Processor]
+        SL[State Law Engine]
+        RG[Report Generator]
+        AC[Accommodation DB]
+    end
+
+    subgraph "Data Layer"
+        CD[Core Data<br/>Local Storage]
+        KC[Keychain<br/>Secure Storage]
+        UD[UserDefaults<br/>Settings]
+    end
+
+    subgraph "External Services"
+        API[AI API<br/>OpenAI/Claude]
+        ENC[Encryption Layer]
+    end
+
+    subgraph "Export Layer"
+        PDF[PDF Generator]
+        EM[Email Composer]
+        PR[Print Services]
+    end
+
+    UI --> QE
+    QE --> VAL
+    VAL --> AI
+    AI --> SL
+    SL --> AC
+    AC --> RG
+    RG --> CD
+    CD --> KC
+    KC --> UD
+
+    AI -.-> ENC
+    ENC -.-> API
+
+    RG --> PDF
+    PDF --> EM
+    PDF --> PR
+
+    style UI fill:#e1f5fe
+    style CD fill:#fff3e0
+    style API fill:#fce4ec
+    style PDF fill:#e8f5e9

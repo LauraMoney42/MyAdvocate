@@ -1,0 +1,258 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which state do you live in?",
+      "type": "singleChoice",
+      "options": ["Arkansas", "California", "New York", "Oklahoma", "Texas"],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 1
+    },
+    {
+      "id": "q2",
+      "text": "What is your child's age group?",
+      "type": "singleChoice",
+      "options": ["Preschool (3-5 years)", "Elementary (6-10 years)", "Middle School (11-13 years)", "High School (14-18 years)", "Transition Age (18-21 years)"],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 2
+    },
+    {
+      "id": "q3",
+      "text": "What are the main areas where your child may need support?",
+      "type": "multipleChoice",
+      "options": ["Learning Difficulties", "Behavioral Challenges", "Attention & Focus", "Communication", "Physical/Medical", "Social/Emotional"],
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 3
+    },
+    {
+      "id": "q4",
+      "text": "What specific academic challenges is your child facing?",
+      "type": "multipleChoice",
+      "options": ["Reading comprehension", "Writing skills", "Math concepts", "Following instructions", "Completing assignments", "Test-taking", "Organization skills"],
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high", "transition"],
+      "concerns": ["learning"],
+      "isRequired": false,
+      "order": 4
+    },
+    {
+      "id": "q5",
+      "text": "How would you describe your child's current reading level?",
+      "type": "singleChoice",
+      "options": ["Significantly below grade level", "Slightly below grade level", "At grade level", "Above grade level"],
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning"],
+      "isRequired": false,
+      "order": 5
+    },
+    {
+      "id": "q6",
+      "text": "Does your child currently have an IEP or 504 plan?",
+      "type": "singleChoice",
+      "options": ["Yes, an IEP", "Yes, a 504 plan", "No, but we're in the evaluation process", "No"],
+      "category": "current_supports",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 6
+    },
+    {
+      "id": "q7",
+      "text": "What behavioral concerns do you have, if any?",
+      "type": "multipleChoice",
+      "options": ["Difficulty following rules", "Impulsivity", "Aggression", "Defiance", "Anxiety", "Withdrawal", "Attention issues"],
+      "category": "behavioral",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["behavior", "attention"],
+      "isRequired": false,
+      "order": 7
+    },
+    {
+      "id": "q8",
+      "text": "How does your child interact with peers?",
+      "type": "singleChoice",
+      "options": ["Very well - has many friends", "Well - has some close friends", "Struggles - has difficulty making friends", "Prefers to be alone"],
+      "category": "social",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["social"],
+      "isRequired": false,
+      "order": 8
+    },
+    {
+      "id": "q9",
+      "text": "Are there any diagnosed conditions we should be aware of?",
+      "type": "multipleChoice",
+      "options": ["ADHD", "Autism Spectrum Disorder", "Dyslexia", "Anxiety Disorder", "Depression", "Other Learning Disability", "None"],
+      "category": "physical",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 9
+    },
+    {
+      "id": "q10",
+      "text": "What accommodations have been most helpful for your child?",
+      "type": "text",
+      "options": null,
+      "category": "current_supports",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 10
+    },
+    {
+      "id": "q11",
+      "text": "What are your primary goals for the IEP/504 meeting?",
+      "type": "text",
+      "options": null,
+      "category": "goals",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": true,
+      "order": 11
+    },
+    {
+      "id": "q12",
+      "text": "How does your child learn best?",
+      "type": "multipleChoice",
+      "options": ["Visual aids", "Hands-on activities", "Verbal instruction", "Written materials", "One-on-one support", "Small group work"],
+      "category": "academic",
+      "ageGroups": ["preschool", "elementary", "middle", "high"],
+      "concerns": ["learning"],
+      "isRequired": false,
+      "order": 12
+    },
+    {
+      "id": "q13",
+      "text": "What communication challenges does your child face?",
+      "type": "multipleChoice",
+      "options": ["Articulation", "Expressive language", "Receptive language", "Social communication", "Written communication", "None"],
+      "category": "communication",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["communication"],
+      "isRequired": false,
+      "order": 13
+    },
+    {
+      "id": "q14",
+      "text": "How often does your child need breaks during academic tasks?",
+      "type": "singleChoice",
+      "options": ["Very frequently (every 10-15 minutes)", "Frequently (every 20-30 minutes)", "Occasionally (every 45-60 minutes)", "Rarely needs breaks"],
+      "category": "behavioral",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["attention", "behavior"],
+      "isRequired": false,
+      "order": 14
+    },
+    {
+      "id": "q15",
+      "text": "What assistive technology might benefit your child?",
+      "type": "multipleChoice",
+      "options": ["Text-to-speech software", "Speech-to-text software", "Calculator", "Graphic organizers", "Timer/scheduling apps", "None needed"],
+      "category": "current_supports",
+      "ageGroups": ["elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "attention", "communication"],
+      "isRequired": false,
+      "order": 15
+    },
+    {
+      "id": "q16",
+      "text": "How does your child handle transitions between activities?",
+      "type": "singleChoice",
+      "options": ["Very well", "Well with warnings", "Struggles even with preparation", "Very difficult"],
+      "category": "behavioral",
+      "ageGroups": ["preschool", "elementary", "middle"],
+      "concerns": ["behavior", "attention"],
+      "isRequired": false,
+      "order": 16
+    },
+    {
+      "id": "q17",
+      "text": "What physical or medical accommodations does your child need?",
+      "type": "multipleChoice",
+      "options": ["Frequent bathroom breaks", "Medication administration", "Dietary restrictions", "Mobility assistance", "Sensory accommodations", "None"],
+      "category": "physical",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["physical"],
+      "isRequired": false,
+      "order": 17
+    },
+    {
+      "id": "q18",
+      "text": "What concerns do you have about standardized testing?",
+      "type": "multipleChoice",
+      "options": ["Time limits", "Reading requirements", "Anxiety", "Focus/attention", "Physical demands", "None"],
+      "category": "academic",
+      "ageGroups": ["elementary", "middle", "high"],
+      "concerns": ["learning", "attention", "behavior"],
+      "isRequired": false,
+      "order": 18
+    },
+    {
+      "id": "q19",
+      "text": "How would you rate your child's self-advocacy skills?",
+      "type": "singleChoice",
+      "options": ["Excellent", "Good", "Developing", "Needs significant support"],
+      "category": "social",
+      "ageGroups": ["middle", "high", "transition"],
+      "concerns": ["social", "communication"],
+      "isRequired": false,
+      "order": 19
+    },
+    {
+      "id": "q20",
+      "text": "What post-secondary goals are you considering?",
+      "type": "multipleChoice",
+      "options": ["College", "Vocational training", "Employment", "Independent living skills", "Day programs", "Not sure yet"],
+      "category": "goals",
+      "ageGroups": ["high", "transition"],
+      "concerns": ["learning", "social", "behavior"],
+      "isRequired": false,
+      "order": 20
+    },
+    {
+      "id": "q21",
+      "text": "What concerns do you have about the school environment?",
+      "type": "text",
+      "options": null,
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 21
+    },
+    {
+      "id": "q22",
+      "text": "What successes has your child had that we should celebrate?",
+      "type": "text",
+      "options": null,
+      "category": "goals",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 22
+    },
+    {
+      "id": "q23",
+      "text": "Is there anything else you'd like the IEP/504 team to know?",
+      "type": "text",
+      "options": null,
+      "category": "family_situation",
+      "ageGroups": ["preschool", "elementary", "middle", "high", "transition"],
+      "concerns": ["learning", "behavior", "attention", "communication", "physical", "social"],
+      "isRequired": false,
+      "order": 23
+    }
+  ],
+  "stateSpecificQuestions": {}
+}
